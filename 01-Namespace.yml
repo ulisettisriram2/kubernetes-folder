@@ -1,0 +1,6 @@
+apiVesrion: v1
+kind: Namespace
+metadata:
+  name: frist-project
+  labels:
+    name: dev-first-project
